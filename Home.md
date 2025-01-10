@@ -6,6 +6,6 @@
 
 ## Содержание
 
-- [User Stories и Use Cases](#user-stories-and-use-cases)
-- [База данных](#database)
-- [Эндпоинты](#endpoints)
+- [User Stories и Use Cases](#User-Stories-и-Use-Cases)
+- [База данных](#Database-model)
+- [Эндпоинты](#Endpoints)
