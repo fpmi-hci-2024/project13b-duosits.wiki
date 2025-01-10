@@ -6,7 +6,6 @@
 
 ## Содержание
 
-- [О проекте](#about-project)
 - [User Stories и Use Cases](#user-stories-and-use-cases)
 - [База данных](#database)
 - [Эндпоинты](#endpoints)
